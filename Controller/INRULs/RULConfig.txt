@@ -336,6 +336,21 @@ Source: AvenueAdvanced/Intersections.rul
 
 ########################################################
 
+File: NetworkAddonMod_WaterPipe_Sewer_INRULs.dat
+
+# Water pipe + sewer: pre-oriented pipe pieces 0x06C00000-0x06FFFFFF.
+# Needs Water_Pipe_Sewer.dat (models) and optionally the NAM DLL Water Pipe / Sewer Sides patch.
+
+TGI: 0x0A5BCF4B 0xAA5BCF57 0x00000003
+Compressed: 1
+Source: PipeBasic/RUL03_Pipe_Sewer.rul
+
+TGI: 0x0A5BCF4B 0xAA5BCF57 0x00000004
+Compressed: 1
+Source: PipeAdvanced/RUL04_Pipe_Sewer.rul
+
+########################################################
+
 File: NetworkAddonMod_Advice.dat
 
 TGI: 0xCA63E2A3 0x4A5E8EF6 0x2A504B00
